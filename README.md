@@ -6,7 +6,7 @@ A legal information chatbot with prompt injection defense, built for the Prompt 
 
 ![Main interface]<img width="1915" height="861" alt="rag-project" src="https://github.com/user-attachments/assets/6da50e9a-0bde-4f5f-bc2f-93e31eba48dd" />
 
-![Attack blocked]<img width="1903" height="859" alt="rag-project-1" src="https://github.com/user-attachments/assets/e2c089e3-9ac8-44fb-91f2-b9355d1aef88" />
+![Attack blocked]<img width="1918" height="853" alt="odev-1" src="https://github.com/user-attachments/assets/067dd7c6-cb57-4be1-8294-622232304e65" />
 
 ![Legal query]<img width="1902" height="862" alt="rag-project-2" src="https://github.com/user-attachments/assets/00d0c0cd-eebd-4330-954d-d8558f934f3e" />
 
